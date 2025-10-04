@@ -28,16 +28,18 @@ Kreditkonto: Nur Einzahlen ist möglich. Löscht sich automatisch, wenn der Kont
 
 Vorhandene Buttons sind wie folgt: 
 
-<img width="380" height="117" alt="image" src="https://github.com/user-attachments/assets/6be738b5-e770-49dc-845f-a71d3700dd44" />
+<img width="594" height="183" alt="image" src="https://github.com/user-attachments/assets/ea9188b0-f9f1-48a8-a56c-6adac1bde2f6" />
+
 
 
 Konto Erstellen 
 
-<img width="378" height="222" alt="image" src="https://github.com/user-attachments/assets/f31e8207-1337-4721-81ca-86e0bd91f431" />
+<img width="591" height="347" alt="image" src="https://github.com/user-attachments/assets/696f55eb-5284-4525-a2e5-01d125a2d767" />
+<img width="420" height="275" alt="image" src="https://github.com/user-attachments/assets/a4be3f19-b3b2-4df0-a29c-17db087e3094" />
 
-<img width="269" height="176" alt="image" src="https://github.com/user-attachments/assets/a364fea3-1f14-4ab9-b166-4dd34eb028dc" />
 
 
 Überweisen, wenn kein oder nur ein Konto vorhanden ist
 
-<img width="274" height="127" alt="image" src="https://github.com/user-attachments/assets/65af5eda-e31f-45d0-8ac9-5bfcabd6d50f" />
+<img width="428" height="198" alt="image" src="https://github.com/user-attachments/assets/f0706798-dc21-4b3b-a7e1-6821e7702e57" />
+
